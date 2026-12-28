@@ -1,29 +1,30 @@
 {
-  "total_solved": 106,
+  "total_solved": 120,
   "difficulty_breakdown": {
-    "Easy": 34,
-    "Medium": 45,
-    "Hard": 27
+    "Easy": 36,
+    "Medium": 52,
+    "Hard": 32
   },
   "topic_distribution": {
-    "Array": 48,
-    "String": 32,
-    "Math": 27,
-    "Dynamic Programming": 20,
-    "Hash Table": 18,
-    "Sorting": 17,
-    "Two Pointers": 15,
+    "Array": 53,
+    "String": 41,
+    "Math": 28,
+    "Dynamic Programming": 26,
+    "Hash Table": 19,
+    "Sorting": 18,
+    "Two Pointers": 16,
+    "Stack": 15,
+    "Greedy": 12,
     "Depth-First Search": 11,
+    "Matrix": 10,
     "Tree": 10,
     "Binary Tree": 10,
-    "Stack": 9,
-    "Binary Search": 8,
-    "Matrix": 8,
-    "Greedy": 7,
-    "Breadth-First Search": 7,
-    "Backtracking": 7,
+    "Binary Search": 9,
+    "Backtracking": 9,
+    "Breadth-First Search": 8,
+    "Bracket Sequences": 8,
+    "Bit Manipulation": 7,
     "Recursion": 6,
-    "Bit Manipulation": 6,
     "Linked List": 5,
     "Number Theory": 5,
     "Minimax": 4,
@@ -33,12 +34,12 @@
     "Enumeration": 4,
     "Graph Theory": 4,
     "Simulation": 4,
+    "Heap (Priority Queue)": 3,
     "Sliding Window": 3,
     "Counting": 3,
     "Combinatorics": 3,
     "Divide and Conquer": 3,
     "Monotonic Stack": 3,
-    "Heap (Priority Queue)": 2,
     "Binary Search Tree": 2,
     "Segment Tree": 2,
     "String Matching": 2,
@@ -55,87 +56,87 @@
     "Hash Function": 1,
     "Database": 1
   },
-  "last_updated": "2026-08-12 05:12:47 UTC",
+  "last_updated": "2026-12-28 15:12:19 UTC",
   "recent_solved": [
     {
-      "problem_id": "3225",
-      "problem_title": "Length of Longest Subarray With at Most K Frequency",
-      "difficulty": "Medium",
-      "language": "java",
-      "solved_at": "2026-08-12",
-      "file_path": "leetcode/Medium/Arrays/3225_Length_Of_Longest_Subarray_With_At_Most_K_Frequency/solution.java"
-    },
-    {
-      "problem_id": "3236",
-      "problem_title": "Smallest Missing Integer Greater Than Sequential Prefix Sum",
-      "difficulty": "Easy",
-      "language": "java",
-      "solved_at": "2026-08-11",
-      "file_path": "leetcode/Easy/Arrays/3236_Smallest_Missing_Integer_Greater_Than_Sequential_Prefix_Sum/solution.java"
-    },
-    {
-      "problem_id": "1617",
-      "problem_title": "Stone Game IV",
+      "problem_id": "3153",
+      "problem_title": "Apply Operations on Array to Maximize Sum of Squares",
       "difficulty": "Hard",
       "language": "java",
-      "solved_at": "2026-08-10",
-      "file_path": "leetcode/Hard/Math/1617_Stone_Game_Iv/solution.java"
+      "solved_at": "2026-10-12",
+      "file_path": "leetcode/Hard/Arrays/3153_Apply_Operations_On_Array_To_Maximize_Sum_Of_Squares/solution.java"
     },
     {
-      "problem_id": "1240",
-      "problem_title": "Stone Game II",
+      "problem_id": "2418",
+      "problem_title": "Minimum Sum of Squared Difference",
       "difficulty": "Medium",
       "language": "java",
-      "solved_at": "2026-08-09",
-      "file_path": "leetcode/Medium/Arrays/1240_Stone_Game_Ii/solution.java"
+      "solved_at": "2026-10-10",
+      "file_path": "leetcode/Medium/Arrays/2418_Minimum_Sum_Of_Squared_Difference/solution.java"
     },
     {
-      "problem_id": "3584",
-      "problem_title": "Find the Lexicographically Smallest Valid Sequence",
+      "problem_id": "301",
+      "problem_title": "Remove Invalid Parentheses",
+      "difficulty": "Hard",
+      "language": "java",
+      "solved_at": "2026-10-07",
+      "file_path": "leetcode/Hard/Strings/0301_Remove_Invalid_Parentheses/solution.java"
+    },
+    {
+      "problem_id": "957",
+      "problem_title": "Minimum Add to Make Parentheses Valid",
       "difficulty": "Medium",
       "language": "java",
-      "solved_at": "2026-08-08",
-      "file_path": "leetcode/Medium/Two_Pointers/3584_Find_The_Lexicographically_Smallest_Valid_Sequence/solution.java"
+      "solved_at": "2026-10-06",
+      "file_path": "leetcode/Medium/Strings/0957_Minimum_Add_To_Make_Parentheses_Valid/solution.java"
     },
     {
-      "problem_id": "3626",
-      "problem_title": "Smallest Divisible Digit Product I",
+      "problem_id": "678",
+      "problem_title": "Valid Parenthesis String",
+      "difficulty": "Medium",
+      "language": "java",
+      "solved_at": "2026-10-04",
+      "file_path": "leetcode/Medium/Strings/0678_Valid_Parenthesis_String/solution.java"
+    },
+    {
+      "problem_id": "32",
+      "problem_title": "Longest Valid Parentheses",
+      "difficulty": "Hard",
+      "language": "java",
+      "solved_at": "2026-10-03",
+      "file_path": "leetcode/Hard/Strings/0032_Longest_Valid_Parentheses/solution.java"
+    },
+    {
+      "problem_id": "22",
+      "problem_title": "Generate Parentheses",
+      "difficulty": "Medium",
+      "language": "java",
+      "solved_at": "2026-10-02",
+      "file_path": "leetcode/Medium/Strings/0022_Generate_Parentheses/solution.java"
+    },
+    {
+      "problem_id": "20",
+      "problem_title": "Valid Parentheses",
       "difficulty": "Easy",
       "language": "java",
-      "solved_at": "2026-08-06",
-      "file_path": "leetcode/Easy/Math/3626_Smallest_Divisible_Digit_Product_I/solution.java"
+      "solved_at": "2026-10-01",
+      "file_path": "leetcode/Easy/Strings/0020_Valid_Parentheses/solution.java"
     },
     {
-      "problem_id": "3561",
-      "problem_title": "Remove Methods From Project",
+      "problem_id": "3831",
+      "problem_title": "Find X Value of Array I",
       "difficulty": "Medium",
       "language": "java",
-      "solved_at": "2026-08-05",
-      "file_path": "leetcode/Medium/Depth-First_Search/3561_Remove_Methods_From_Project/solution.java"
+      "solved_at": "2026-09-30",
+      "file_path": "leetcode/Medium/Arrays/3831_Find_X_Value_Of_Array_I/solution.java"
     },
     {
-      "problem_id": "4107",
-      "problem_title": "Find Missing Elements",
-      "difficulty": "Easy",
+      "problem_id": "2559",
+      "problem_title": "Maximum Number of Non-overlapping Palindrome Substrings",
+      "difficulty": "Hard",
       "language": "java",
-      "solved_at": "2026-08-04",
-      "file_path": "leetcode/Easy/Arrays/4107_Find_Missing_Elements/solution.java"
-    },
-    {
-      "problem_id": "909",
-      "problem_title": "Stone Game",
-      "difficulty": "Medium",
-      "language": "java",
-      "solved_at": "2026-08-02",
-      "file_path": "leetcode/Medium/Arrays/0909_Stone_Game/solution.java"
-    },
-    {
-      "problem_id": "486",
-      "problem_title": "Predict the Winner",
-      "difficulty": "Medium",
-      "language": "java",
-      "solved_at": "2026-08-01",
-      "file_path": "leetcode/Medium/Arrays/0486_Predict_The_Winner/solution.java"
+      "solved_at": "2026-09-30",
+      "file_path": "leetcode/Hard/Two_Pointers/2559_Maximum_Number_Of_Non_Overlapping_Palindrome_Substrings/solution.java"
     }
   ]
 }
